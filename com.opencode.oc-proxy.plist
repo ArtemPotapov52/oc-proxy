@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>Label</key>
+    <string>com.opencode.oc-proxy</string>
+    <key>ProgramArguments</key>
+    <array>
+        <string>/usr/bin/python3</string>
+        <string>/path/to/oc_proxy.py</string>
+    </array>
+    <key>RunAtLoad</key>
+    <true/>
+    <key>KeepAlive</key>
+    <true/>
+    <key>WorkingDirectory</key>
+    <string>/path/to/project</string>
+    <key>StandardOutPath</key>
+    <string>/tmp/oc-proxy.stdout.log</string>
+    <key>StandardErrorPath</key>
+    <string>/tmp/oc-proxy.stderr.log</string>
+    <key>EnvironmentVariables</key>
+    <dict>
+        <key>OC_PROXY_PORT</key>
+        <string>8099</string>
+    </dict>
+</dict>
+</plist>
